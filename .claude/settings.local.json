@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:aiche.onlinelibrary.wiley.com)",
+      "WebFetch(domain:www.cell.com)",
+      "WebFetch(domain:api.crossref.org)",
+      "WebFetch(domain:eutils.ncbi.nlm.nih.gov)",
+      "Bash(powershell -Command \"Get-ChildItem | Select-Object Name, LastWriteTime | Sort-Object LastWriteTime -Descending | Format-Table -AutoSize\")",
+      "Bash(node update-gallery.js)",
+      "Bash(node *)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git rm *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}
