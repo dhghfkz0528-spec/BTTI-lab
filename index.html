@@ -4,6 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BTTI Lab — Basic Translational T cell Immunology</title>
+<meta property="og:title" content="BTTI Lab — Basic Translational T cell Immunology">
+<meta property="og:description" content="T cell 활성화·소진 기전 규명 및 면역 항암 치료제 개발 연구실 · Korea Institute of Science and Technology (KIST)">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="images/og-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -394,6 +400,7 @@ body {
   border-radius: 1px;
 }
 
+
 @media(max-width:900px){ .research-grid { grid-template-columns: 1fr; } }
 
 /* ── PUBLICATIONS ────────────────────────── */
@@ -458,8 +465,8 @@ body {
 /* PI */
 .team-pi {
   display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: 4rem;
+  grid-template-columns: 200px 1fr;
+  gap: 3.5rem;
   align-items: start;
   padding: 3.5rem;
   background: var(--bg);
@@ -616,6 +623,7 @@ body {
 .member-card {}
 .member-photo {
   aspect-ratio: 3/4;
+  max-height: 220px;
   background: linear-gradient(145deg, #EEF3FF, #D9E5FF);
   border-radius: 1px;
   display: flex;
@@ -634,7 +642,7 @@ body {
 /* Intern grid — 2 col */
 .interns-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; }
 
-@media(max-width:1100px){ .team-pi { grid-template-columns: 200px 1fr; gap: 2.5rem; } }
+@media(max-width:1100px){ .team-pi { grid-template-columns: 165px 1fr; gap: 2.5rem; } }
 @media(max-width:768px){
   .team-pi { grid-template-columns: 1fr; }
   .members-grid, .interns-grid { grid-template-columns: repeat(2, 1fr); }
@@ -924,23 +932,28 @@ footer {
   </div>
   <div class="research-grid reveal">
 
-    <!-- Card 1: Immunotherapy -->
+    <!-- Card 1: Cancer Immunotherapy -->
     <div class="r-card">
       <div class="r-num">01</div>
       <svg class="r-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
-        <path d="M7 12.5s1.5-3 5-3 5 3 5 3M7 12.5s1.5 3 5 3 5-3 5-3"/>
-        <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M8.5 12c0-1.93 1.57-3.5 3.5-3.5s3.5 1.57 3.5 3.5"/>
+        <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/>
+        <path d="M5.3 5.3l1.2 1.2M17.5 17.5l1.2 1.2M5.3 18.7l1.2-1.2M17.5 6.5l1.2-1.2"/>
       </svg>
       <h3>Cancer Immunotherapy</h3>
       <p>
-        T 세포 기반 면역 항암 치료제의 메커니즘을 규명하고 치료 효능을 높이기 위한 전략을 연구합니다.
-        종양 미세환경에서 T 세포 기능 저하(exhaustion)를 극복하는 새로운 접근법을 탐구합니다.
+        T 세포 기반 면역 항암 치료의 치료 효능 증진을 위한 전임상 및 중개 연구를 수행합니다.
+        특히 종양 미세환경(Tumor Microenvironment, TME) 내에서 T cell exhaustion을 유도하는
+        면역억제 기전에 주목하며, TME 구성 요소 간의 상호작용이 T 세포의 기능적 소진 및
+        항종양 면역 반응 저하에 미치는 영향을 체계적으로 분석합니다. 이를 바탕으로
+        면역억제적 TME를 재프로그래밍하고 T 세포의 지속적인 항종양 활성을 회복시키는
+        새로운 치료 전략 개발을 목표로 합니다.
       </p>
       <div class="r-tags">
-        <span class="r-tag">Tumor Microenvironment</span>
+        <span class="r-tag">Cancer Immunotherapy</span>
         <span class="r-tag">T cell Exhaustion</span>
-        <span class="r-tag">Adoptive Cell Therapy</span>
+        <span class="r-tag">Tumor Microenvironment</span>
         <span class="r-tag">Antibody Drug Conjugate</span>
       </div>
     </div>
@@ -953,12 +966,16 @@ footer {
       </svg>
       <h3>CAR-T Cell Engineering</h3>
       <p>
-        키메라 항원 수용체(CAR)를 설계·최적화하여 고형 종양을 포함한 다양한 암종에 효과적인
-        CAR-T 세포 치료제를 개발합니다. 차세대 CAR 구조와 T 세포 제조 공정을 연구합니다.
+        키메라 항원 수용체(Chimeric Antigen Receptor, CAR)의 구조적 설계 및 기능적 최적화를 통해
+        혈액암을 포함한 다양한 암종에 대한 CAR-T 세포 치료제 개발을 수행합니다.
+        산업체와의 협력 연구를 통해 차세대 CAR 구조를 설계하고, 환자 유래 샘플을 활용한
+        전임상 효능 평가 및 기능 검증을 진행합니다. 이를 통해 실제 임상 환경을 반영한
+        치료 반응성 분석과 CAR-T 세포 제조 공정의 최적화를 병행하여
+        치료제의 임상 적용 가능성을 높이는 것을 목표로 합니다.
       </p>
       <div class="r-tags">
         <span class="r-tag">CAR Design</span>
-        <span class="r-tag">Solid Tumors</span>
+        <span class="r-tag">Hematologic Malignancies</span>
         <span class="r-tag">Gene Engineering</span>
       </div>
     </div>
@@ -972,14 +989,18 @@ footer {
       </svg>
       <h3>Immune Checkpoint Biology</h3>
       <p>
-        PD-1, CTLA-4를 비롯한 면역 관문 수용체의 신호전달 기전을 기초적으로 규명하고,
-        체크포인트 억제 치료에 대한 반응성 및 내성 메커니즘을 분자 수준에서 연구합니다.
+        TIGIT, LAG-3, TIM-3 등 차세대 면역 관문 수용체의 신호전달 기전 및
+        co-stimulatory 경로와의 상호작용을 체계적으로 분석합니다.
+        이를 기반으로 단일 항체 및 이중특이성 항체(Bispecific Antibody) 포맷을 활용한
+        복합 면역 관문 차단 전략을 연구하며, 암뿐만 아니라 자가면역질환을 포함한
+        다양한 면역 질환에서의 치료 전략 개발을 목표로 합니다.
       </p>
       <div class="r-tags">
         <span class="r-tag">TIGIT</span>
-        <span class="r-tag">PD-1 / PD-L1</span>
-        <span class="r-tag">CTLA-4</span>
-        <span class="r-tag">Resistance Mechanisms</span>
+        <span class="r-tag">LAG-3</span>
+        <span class="r-tag">TIM-3</span>
+        <span class="r-tag">Co-stimulation</span>
+        <span class="r-tag">Bispecific Antibody</span>
       </div>
     </div>
 
@@ -992,7 +1013,7 @@ footer {
     <div class="pub-sidebar-sticky">
       <p class="s-label">주요 연구 논문</p>
       <h2 class="s-title"><em>Publications</em></h2>
-      <p class="s-desc">T 세포 면역학 분야 주요 학술지에 발표된 최신 연구 성과입니다.</p>
+      <p class="s-desc">학술지에 발표된 최신 연구 성과입니다.</p>
     </div>
     <div class="pub-list reveal">
       <a href="https://www.bmbreports.org/journal/view.html?volume=58&number=7&spage=307" target="_blank" rel="noopener" class="pub-item">
@@ -1050,7 +1071,6 @@ footer {
     <div class="pub-prior-header">
       <p class="s-label">PI 대표 논문</p>
       <h2 class="s-title">Prior <em>Work</em></h2>
-      <p class="s-desc">PI의 주요 연구 성과입니다.</p>
     </div>
     <ul class="pi-pub-list">
       <li><span><span class="pi-pub-key">Park Y*</span>, Jin HS*, Lopez J, et al. SHARPIN controls regulatory T cells by negatively modulating the T cell antigen receptor complex. <span class="pi-pub-j">Nature Immunol.</span> 2016; 17(3):286–96.</span></li>
