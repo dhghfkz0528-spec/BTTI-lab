@@ -3,12 +3,12 @@
  * 새 사진 추가 후 "node update-gallery.js" 를 다시 실행하세요 */
 window.GALLERY_IMAGES = [
   {
-    "filename": "2026-11-19.PNG",
-    "date": "2026-11-19T00:00:00.000Z"
-  },
-  {
     "filename": "2026-11.jpg",
     "date": "2026-11-01T00:00:00.000Z"
+  },
+  {
+    "filename": "2026-11-19.PNG",
+    "date": "2026-11-19T00:00:00.000Z"
   },
   {
     "filename": "2026-05.jpeg",
